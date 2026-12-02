@@ -1,0 +1,32 @@
+name: Part request / 新元件需求
+description: Ask for a part for a Waveshare board that is not in this repository. / 请求添加本仓库还没有的微雪开发板元件。
+labels: [part request]
+body:
+  - type: input
+    id: board
+    attributes:
+      label: Board / 型号
+      placeholder: ESP32-C6-Zero
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Product page / 产品文档
+      description: Link to the board on docs.waveshare.com, docs.waveshare.net, or the Waveshare store. / 该型号的文档或商城链接。
+    validations:
+      required: true
+  - type: checkboxes
+    id: version
+    attributes:
+      label: Version / 版本
+      options:
+        - label: THT, with pin headers / 排针版
+        - label: SMD, soldered by castellated pads / 贴装版
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing parts / 已有元件
+      description: |
+        If someone has already made a Fritzing part for this board, give the link, author, and license.
+        如果已有人做过这块板子的 Fritzing 元件，请给出链接、作者和许可。

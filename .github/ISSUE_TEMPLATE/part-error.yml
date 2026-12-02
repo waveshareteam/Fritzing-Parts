@@ -1,0 +1,43 @@
+name: Part error / 元件错误
+description: Wrong pin, wrong graphic, or the part fails to import. / 引脚错误、图形错误或无法导入。
+labels: [bug]
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Part / 元件
+      description: Board and version. / 型号和版本。
+      placeholder: ESP32-S31-Zero THT
+    validations:
+      required: true
+  - type: checkboxes
+    id: view
+    attributes:
+      label: Where / 位置
+      options:
+        - label: Breadboard view / 面包板视图
+        - label: Schematic view / 原理图视图
+        - label: PCB view / PCB 视图
+        - label: Part properties or pin names / 元件属性或引脚名
+        - label: Import / 导入
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / 问题
+      description: What is wrong and what it should be. A screenshot helps. / 哪里不对、应该是什么。最好附截图。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / 依据
+      description: |
+        What you compared against: the board's schematic, photo of the real board, dimension drawing, or the product page. Give a link or an image.
+        你对照的资料：原理图、实物照片、尺寸图或产品文档。给出链接或图片。
+    validations:
+      required: true
+  - type: input
+    id: fritzing
+    attributes:
+      label: Fritzing version / Fritzing 版本
+      placeholder: "1.0.5"

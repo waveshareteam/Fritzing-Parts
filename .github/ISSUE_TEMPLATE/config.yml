@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Attribution or license / 署名或许可问题
+    url: https://github.com/waveshareteam/Fritzing-Parts#license
+    about: Contact us by email. / 请通过邮件联系。
+  - name: Board usage / 开发板使用问题
+    url: https://docs.waveshare.com/
+    about: Questions about the board itself go to the product docs. / 开发板本身的问题请查阅产品文档。
