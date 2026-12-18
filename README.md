@@ -18,11 +18,14 @@ Fritzing parts for Waveshare development boards.
 | [ESP32-S3-DEV-KIT-N8R8](https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8/) | [Download](parts/ESP32-S3-DEV-KIT-N8R8-tht.fzpz) | [Download](parts/ESP32-S3-DEV-KIT-N8R8-smd.fzpz) | Waveshare | CC BY-SA 3.0 |
 | [ESP32-S3-Nano](https://docs.waveshare.com/ESP32-S3-Nano/) | [Download](parts/ESP32-S3-Nano-tht.fzpz) | [Download](parts/ESP32-S3-Nano-smd.fzpz) | Waveshare | CC BY-SA 3.0 |
 | [ESP32-S3-Pico](https://docs.waveshare.com/ESP32-S3-Pico/) | [Download](parts/ESP32-S3-Pico-tht.fzpz) | [Download](parts/ESP32-S3-Pico-smd.fzpz) | Waveshare | CC BY-SA 3.0 |
+| [ESP32-S3-Touch-LCD-1.47](https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47/) | [Download](parts/ESP32-S3-Touch-LCD-1.47-tht.fzpz) | — | Waveshare | CC BY-SA 3.0 |
 | [ESP32-S3-Zero](https://docs.waveshare.com/ESP32-S3-Zero/) | [Download](parts/ESP32-S3-Zero-tht.fzpz) | [Download](parts/ESP32-S3-Zero-smd.fzpz) | Modified from [Peter Van Epp (vanepp)](https://forum.fritzing.org/t/esp32-s3-zero-by-waveshare/23187) | CC BY-NC-SA 3.0 |
 | [ESP32-S31-Zero](https://docs.waveshare.com/ESP32-S31-Zero/) | [Download](parts/ESP32-S31-Zero-tht.fzpz) | [Download](parts/ESP32-S31-Zero-smd.fzpz) | Waveshare | CC BY-SA 3.0 |
 
 - **THT**: boards with soldered 2.54 mm pin headers, for breadboards and through-hole carrier boards.
 - **SMD**: boards soldered directly onto a carrier board by the castellated pads.
+
+For the ESP32-S3-Touch-LCD-1.47, the breadboard view shows the back of the module. The PCB view shows the carrier board from the display side. With USB-C at the top, VBUS is at the upper left in the breadboard view and the upper right in the PCB view.
 
 ## Usage
 
